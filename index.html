@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>TableTap — Restaurant Ordering Demo</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="brand-mark">T</span><strong>TableTap</strong><small> RESTAURANT DEMO</small></div>
+    <button id="roleToggle" class="outline">Switch to Kitchen</button>
+  </header>
+  <main>
+    <section id="customerView">
+      <div class="hero">
+        <p class="eyebrow">WELCOME TO</p>
+        <h1>Spice Garden</h1>
+        <p>Fresh food · Made with care</p>
+        <span class="table-tag">TABLE 04 · DEMO MENU</span>
+      </div>
+      <div class="section-head"><div><p class="eyebrow">EXPLORE OUR MENU</p><h2>Popular dishes</h2></div><span id="cartCount" class="count">0 items</span></div>
+      <div id="menu" class="menu-grid"></div>
+      <section class="cart-panel">
+        <div class="section-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your order</h2></div><strong id="total">₹0</strong></div>
+        <div id="cartItems"><p class="muted">Add a dish to start your order.</p></div>
+        <button id="placeOrder" class="primary full" disabled>Place demo order</button>
+        <p class="fine">Demo only: no real payment or restaurant notification.</p>
+      </section>
+    </section>
+    <section id="kitchenView" hidden>
+      <div class="section-head"><div><p class="eyebrow">STAFF WORKSPACE</p><h1>Kitchen display</h1><p class="muted">Incoming customer orders appear here.</p></div><span class="live-dot">DEMO LIVE</span></div>
+      <div id="orders" class="orders-grid"></div>
+    </section>
+  </main>
+  <footer>TableTap prototype · Built for testing restaurant workflows</footer>
+  <script src="src/app.js"></script>
+</body>
+</html>
